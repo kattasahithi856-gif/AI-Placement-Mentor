@@ -4,26 +4,10 @@ import os
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from config import client
-def run_companymatcher_agent():
-    skills="""
-    C++
-    Java
-    Python
-    DSA
-    LangChain
-    Ollama
-    RAG
-    """
-    goal="AI Engineer"
+def run_companymatcher_agent(skills,goal,projects):
+    
 
-    projects="""
-    1.AI Placement Mentor
-    2. Roadmap Generator using Gemini API
-    3.Interview Preparation Agent
-    4.Project Recommendation Agent
-    5.Resume Analyzer using Gemini
-    6.Local LLM Chatbot using Ollama
-    """
+   
 
     prompt=f"""
     You are an expert AI Placement Mentor
@@ -40,6 +24,4 @@ def run_companymatcher_agent():
         contents=prompt
     )
 
-    print("MATCHING COMPANIES")
-    print(response.text)
-    
+    return response.text

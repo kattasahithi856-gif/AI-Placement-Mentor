@@ -1,0 +1,227 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* Body */
+
+body{
+
+    background:linear-gradient(135deg,#6C63FF,#836FFF);
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+/* Main Container */
+
+.container{
+
+    width:90%;
+
+    max-width:900px;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+
+}
+
+/* Heading */
+
+h1{
+
+    text-align:center;
+
+    color:#4B3EFF;
+
+    margin-bottom:10px;
+
+}
+
+/* Subtitle */
+
+.subtitle{
+
+    text-align:center;
+
+    color:gray;
+
+    margin-bottom:35px;
+
+    font-size:15px;
+
+}
+
+/* Sections */
+
+.section{
+
+    margin-bottom:30px;
+
+}
+
+/* Section Heading */
+
+.section h2{
+
+    color:#4B3EFF;
+
+    margin-bottom:15px;
+
+}
+
+/* Inputs */
+
+input,
+textarea{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-bottom:15px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    font-size:15px;
+
+    outline:none;
+
+    transition:0.3s;
+
+}
+
+/* Input Focus */
+
+input:focus,
+textarea:focus{
+
+    border-color:#6C63FF;
+
+    box-shadow:0 0 6px rgba(108,99,255,0.4);
+
+}
+
+/* File Input */
+
+input[type="file"]{
+
+    background:#f5f5f5;
+
+}
+
+/* Buttons */
+
+button{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-bottom:12px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#6C63FF;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+/* Hover */
+
+button:hover{
+
+    background:#564bd8;
+
+    transform:translateY(-2px);
+
+}
+
+/* Button Group */
+
+.button-group{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:15px;
+
+}
+
+/* Output Box */
+
+#output{
+
+    margin-top:15px;
+
+    background:#F8F8FF;
+
+    border:1px solid #ddd;
+
+    border-radius:12px;
+
+    padding:20px;
+
+    min-height:250px;
+
+    max-height:450px;
+
+    overflow-y:auto;
+
+    white-space:pre-wrap;
+
+    line-height:1.7;
+
+    color:#333;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .button-group{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .container{
+
+        width:100%;
+
+    }
+
+}

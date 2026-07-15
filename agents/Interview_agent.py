@@ -4,18 +4,8 @@ import os
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from config import client
-def run_interview_agent():
-  skills = """
-  C++
-  Java
-  Python
-  DSA
-  LangChain
-  Ollama
-  RAG
-  """
-
-  goal = "AI Engineer"
+def run_interview_agent(skills,goal):
+  
 
   prompt=f"""
     You are an expert Placement Mentor. 
@@ -36,7 +26,5 @@ def run_interview_agent():
       
     ) 
 
-  print("INTERVIEW REPORT")
-  print(response.text)
-
+  return response.text
   

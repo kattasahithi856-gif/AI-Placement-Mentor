@@ -1,3 +1,22 @@
+# Virtual Environment
 .venv/
+
+# Environment Variables
 .env
+
+# Python Cache
 __pycache__/
+*.py[cod]
+
+# Uploaded Resume PDFs
+uploads/
+
+# FAISS Vector Database
+vector_db/
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db

@@ -6,18 +6,8 @@ sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from config import client
 # Student Profile
-def run_roadmap_agent():
-    skills = """
-    C++
-    Java
-    Python
-    DSA
-    LangChain
-    Ollama
-    RAG
-    """
-
-    goal = "AI Engineer"
+def run_roadmap_agent(skills, goal):
+    
 
     # Prompt
     prompt = f"""
@@ -86,8 +76,6 @@ def run_roadmap_agent():
     )
 
     # Print Output
-    print("ROADMAP REPORT")
-    print("=" * 50)
-    print(response.text)
+    return response.text
 
    

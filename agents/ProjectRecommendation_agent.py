@@ -5,18 +5,9 @@ sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from config import client
 
-def run_projectrecommendation_agent():
+def run_projectrecommendation_agent(skills,goal):
 
-    skills="""
-    C++
-    Java
-    Python
-    DSA
-    LangChain
-    Ollama
-    RAG
-    """
-    goal="AI Engineer"
+   
 
     prompt=f"""
     YOu are an expert Placement mentor.
@@ -38,8 +29,8 @@ def run_projectrecommendation_agent():
 
     )
 
-    print("PROJECT RECOMMENDATIONS")
-    print(response.text)
+   
+    return response.text
 
     
 

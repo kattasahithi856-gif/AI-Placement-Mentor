@@ -4,30 +4,13 @@ import os
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from config import client
+from rag.rag_pipeline import retrieve_context
+
+
 def run_resume_agent():
-    resume = """
-    Name: Sahithi
 
-    Education:
-    B.Tech CSE, SASTRA University
-
-    Skills:
-    C++, Python, DSA, LangChain, Ollama
-
-    Projects:
-    AI Placement Mentor
-
-    Goal:
-    AI Engineer
-
-    Certifications:
-    AI Agents Course by Vamsi Bhavani
-    """
-
-    prompt = f"""
-    You are an expert ATS Resume Reviewer, Senior Recruiter and Placement Mentor.
-
-    Analyze the resume and provide:
+    question = """
+    Analyze this resume and provide:
 
     1. ATS Score (out of 100)
     2. Strengths
@@ -37,17 +20,23 @@ def run_resume_agent():
     6. Suitable Roles
     7. Interview Readiness Score
     8. Final Verdict
+    """
 
-    Resume:
-    {resume}
+    context = retrieve_context(question)
+
+    prompt = f"""
+    You are an expert ATS Resume Reviewer and Placement Mentor.
+
+    Resume Context:
+    {context}
+
+    User Request:
+    {question}
     """
 
     response = client.models.generate_content(
-    model="gemini-2.5-flash",
-    contents=prompt
+        model="gemini-2.5-flash",
+        contents=prompt
     )
 
-    print("RESUME ANALYSIS")
-    print("=" * 50)
-    print(response.text)
-
+    return response.text
